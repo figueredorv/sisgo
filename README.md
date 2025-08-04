@@ -83,6 +83,8 @@ O sistema está **em uso ativo** pela equipe da **Defesa Civil Municipal de Arac
 
 [![sisgo17.png](https://i.postimg.cc/tJs2sf5q/sisgo17.png)](https://postimg.cc/ctNQjF22)
 
+[![Whats-App-Image-2025-08-04-at-15-51-29.jpg](https://i.postimg.cc/Ss3FBr3s/Whats-App-Image-2025-08-04-at-15-51-29.jpg)](https://postimg.cc/62rmRd9J)
+
 
 > *(As imagens foram autorizadas pela instituição para fins de portfólio)*
 
