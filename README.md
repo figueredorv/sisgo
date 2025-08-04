@@ -49,13 +49,40 @@ O sistema está **em uso ativo** pela equipe da **Defesa Civil Municipal de Arac
 
 > Abaixo algumas imagens reais do sistema em funcionamento, com servidores utilizando a ferramenta no dia a dia:
 
-![Usuário usando o sistema](./docs/imagens/usuario1.jpg)
-![Dashboard em TV no centro de operações](.https://www.imagemhost.com.br/image/D9nuk)
+[![sisgo1.png](https://i.postimg.cc/VNXwC0d0/sisgo1.png)](https://postimg.cc/GB3602Pb)
 
+[![sisgo2.png](https://i.postimg.cc/TPcmf9nt/sisgo2.png)](https://postimg.cc/3ydWZ2SG)
 
+[![sisgo3.png](https://i.postimg.cc/3RsDZchJ/sisgo3.png)](https://postimg.cc/k6y4JwDk)
 
+[![sisgo4.png](https://i.postimg.cc/2jWW5rdq/sisgo4.png)](https://postimg.cc/CdF5PyQY)
 
-![Cadastro de nova ocorrência](./docs/imagens/cadastro_ocorrencia.jpg)
+[![sisgo5.png](https://i.postimg.cc/KjZwSTzw/sisgo5.png)](https://postimg.cc/YGsbQhQz)
+
+[![sisgo6.png](https://i.postimg.cc/K8G3QT6L/sisgo6.png)](https://postimg.cc/2Vt5S188)
+
+[![sisgo7.png](https://i.postimg.cc/PqcLtRPz/sisgo7.png)](https://postimg.cc/cKR1hT7r)
+
+[![sisgo8.png](https://i.postimg.cc/6qKpqJwR/sisgo8.png)](https://postimg.cc/9RxhgkDF)
+
+[![sisgo9.png](https://i.postimg.cc/vH3ZYNKg/sisgo9.png)](https://postimg.cc/bsShL3pp)
+
+[![sisgo10.png](https://i.postimg.cc/s2Szh6TJ/sisgo10.png)](https://postimg.cc/Z9TXkct9)
+
+[![sisgo11.png](https://i.postimg.cc/C1ggHGtp/sisgo11.png)](https://postimg.cc/jWZmR7tM)
+
+[![sisgo12.png](https://i.postimg.cc/1zpxtgzC/sisgo12.png)](https://postimg.cc/4KN22xVV)
+
+[![sisgo13.png](https://i.postimg.cc/V6R3q3nX/sisgo13.png)](https://postimg.cc/8J7KDXyC)
+
+[![sisgo14.png](https://i.postimg.cc/kGgLffvz/sisgo14.png)](https://postimg.cc/zb4dfwMF)
+
+[![sisgo15.png](https://i.postimg.cc/13q2CgDm/sisgo15.png)](https://postimg.cc/CRwcdxvX)
+
+[![sisgo16.png](https://i.postimg.cc/BbbwxtqG/sisgo16.png)](https://postimg.cc/vxRzyYgP)
+
+[![sisgo17.png](https://i.postimg.cc/tJs2sf5q/sisgo17.png)](https://postimg.cc/ctNQjF22)
+
 
 > *(As imagens foram autorizadas pela instituição para fins de portfólio)*
 
