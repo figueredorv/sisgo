@@ -1,4 +1,4 @@
-# 🚨 SISGO – Sistema de Gestão de Ocorrências
+# 🚨 SISGO – Sistema de Gerenciamento de Ocorrências
 
 ![Badge](https://img.shields.io/badge/status-Em%20Produção-green)  
 ![Feito com Laravel](https://img.shields.io/badge/Laravel-Framework-red) ![Banco de Dados](https://img.shields.io/badge/MySQL-Banco%20de%20Dados-blue)  
@@ -8,7 +8,7 @@
 
 ## 📌 Sobre o projeto
 
-O **SISGO** (Sistema de Gestão de Ocorrências) é uma plataforma web desenvolvida com o objetivo de modernizar e agilizar o registro, acompanhamento e análise de ocorrências atendidas pela **Defesa Civil Municipal de Aracaju**.
+O **SISGO** (Sistema de Gerenciamento de Ocorrências) é uma plataforma web desenvolvida com o objetivo de modernizar e agilizar o registro, acompanhamento e análise de ocorrências atendidas pela **Defesa Civil Municipal de Aracaju**.
 
 Desenvolvido inicialmente como projeto acadêmico, o sistema se tornou uma solução **oficialmente adotada** pela Defesa Civil, e atualmente está em uso em ambiente de produção, hospedado em domínio corporativo:
 
